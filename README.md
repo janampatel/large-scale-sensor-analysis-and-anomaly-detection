@@ -115,9 +115,3 @@ The notebook is organized as three self-contained parts. Re-run Section 1 (ETL) 
 | Multi-day heatmap | Hourly energy across all 48 days (Polars lazy, 83 s) |
 | Event detection | 148 transient events; top-10 characterised with timing, axes, frequency |
 | Anomaly scoring | 8 flagged events with Isolation Forest scores + SHAP waterfall explanations |
-
----
-
-## Author
-
-Janam Patel
