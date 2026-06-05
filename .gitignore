@@ -1,0 +1,36 @@
+# Raw data (proprietary sensor logs)
+EWR_BHS_raw_data/
+raw_data/
+*.gz
+
+# Generated parquet cache (too large, regenerate from raw data)
+*.parquet
+parquet/
+
+# Proprietary report documents
+*.docx
+*.pdf
+
+# Internal session tracking and planning docs
+agent_context.md
+claude_plan.md
+plan.md
+interview.md
+
+# Claude Code internal config
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
